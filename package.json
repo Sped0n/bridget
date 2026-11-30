@@ -44,7 +44,7 @@
   "dependencies": {
     "@solidjs/web": "2.0.3",
     "gsap": "^3.15.1",
-    "solid-js": "2.0.3"
+    "solid-js": "2.0.4"
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "3.0.1",
