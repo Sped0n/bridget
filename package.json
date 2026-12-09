@@ -42,7 +42,7 @@
     "hugo:server": "hugo server --source=exampleSite --disableFastRender --renderToMemory -e production --watch --logLevel info"
   },
   "dependencies": {
-    "@solidjs/web": "2.0.3",
+    "@solidjs/web": "2.0.4",
     "gsap": "^3.15.1",
     "solid-js": "2.0.4"
   },

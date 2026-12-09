@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@solidjs/web':
-        specifier: 2.0.3
-        version: 2.0.3(solid-js@2.0.4)
+        specifier: 2.0.4
+        version: 2.0.4(solid-js@2.0.4)
       gsap:
         specifier: ^3.15.1
         version: 3.15.1
@@ -20,7 +20,7 @@ importers:
     devDependencies:
       '@solidjs/vite-plugin':
         specifier: 3.0.1
-        version: 3.0.1(@babel/core@7.29.7(supports-color@8.1.1))(@solidjs/web@2.0.3(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.27.2)(sass-embedded@1.108.2)(sass@1.108.2))
+        version: 3.0.1(@babel/core@7.29.7(supports-color@8.1.1))(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.27.2)(sass-embedded@1.108.2)(sass@1.108.2))
       '@types/node':
         specifier: ^26.6.11
         version: 26.6.11
@@ -832,11 +832,11 @@ packages:
       '@testing-library/jest-dom':
         optional: true
 
-  '@solidjs/web@2.0.3':
-    resolution: {integrity: sha512-XYl9JGOtQ8yJSZRnd6uC+5gYXsYvnIRNxhn89m+F1v6D4d4ZFdTJY2Lq/8XJ3YcjckkCrK/mNfd3kIiqqgnG7w==}
+  '@solidjs/web@2.0.4':
+    resolution: {integrity: sha512-E7bEnI/+z5Lj8fthibMbud8zXbdn5fc0/QJpC4kruxmVIwj/FyrkgiMVqfBmILjaYtKXD3QNEZCKyTV3agbH5A==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
-      solid-js: ^2.0.3
+      solid-js: ^2.0.4
 
   '@tybys/wasm-util@0.10.5':
     resolution: {integrity: sha512-dOGOPxlaNV+G046mZzN+9C0dAcQZeSKcXiVaM0TYy/LM4ttTmgSBDxYfovcYI8Em3+eAbiAYpvWLOv8+ZVRJKA==}
@@ -2052,11 +2052,11 @@ snapshots:
 
   '@solidjs/signals@2.0.4': {}
 
-  '@solidjs/vite-plugin@3.0.1(@babel/core@7.29.7(supports-color@8.1.1))(@solidjs/web@2.0.3(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.27.2)(sass-embedded@1.108.2)(sass@1.108.2))':
+  '@solidjs/vite-plugin@3.0.1(@babel/core@7.29.7(supports-color@8.1.1))(@solidjs/web@2.0.4(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.27.2)(sass-embedded@1.108.2)(sass@1.108.2))':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@solidjs/compiler': 2.0.2
-      '@solidjs/web': 2.0.3(solid-js@2.0.4)
+      '@solidjs/web': 2.0.4(solid-js@2.0.4)
       magic-string: 0.30.21
       merge-anything: 5.1.7
       solid-js: 2.0.4
@@ -2065,7 +2065,7 @@ snapshots:
     optionalDependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
 
-  '@solidjs/web@2.0.3(solid-js@2.0.4)':
+  '@solidjs/web@2.0.4(solid-js@2.0.4)':
     dependencies:
       csstype: 3.2.4
       seroval: 1.8.2
