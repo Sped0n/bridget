@@ -55,7 +55,7 @@
     "oxlint-tsgolint": "7.0.2009",
     "sass-embedded": "^1.109.0",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   },
   "packageManager": "pnpm@11.27.0"
 }
