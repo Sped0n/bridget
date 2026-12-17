@@ -50,7 +50,7 @@
     "@solidjs/vite-plugin": "3.0.1",
     "@types/node": "^26.6.12",
     "npm-run-all2": "^9.1.0",
-    "oxfmt": "0.81.0",
+    "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "sass-embedded": "^1.109.0",
